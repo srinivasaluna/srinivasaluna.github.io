@@ -1,1 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GPS Land Area Measure — Field Area, Distance &amp; Marker Tool</title>
+  <meta name="description" content="Measure land area, perimeter, distance, and GPS coordinates accurately using GPS walk, map tap, or coordinates. Export to PDF, KML, KMZ, GeoJSON, CSV, and sync with Google." />
+  <link rel="icon" type="image/webp" href="./app-icon.webp" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "GPS Land Area Measure",
+    "operatingSystem": "ANDROID",
+    "applicationCategory": "UtilitiesApplication",
+    "url": "https://srinivasaluna.github.io/gps-land-area-measure/",
+    "downloadUrl": "https://play.google.com/store/apps/details?id=com.sriniapps.landmeasure",
+    "author": {
+      "@type": "Organization",
+      "name": "Srini Apps"
+    }
+  }
+  </script>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, sans-serif;
+      background: #f5f5f5;
+      color: #333;
+      line-height: 1.7;
+    }
+
+    header {
+      background: #1A3A6E;
+      color: #fff;
+      padding: 48px 24px 36px;
+      text-align: center;
+    }
+    header .app-icon {
+      width: 76px; height: 76px;
+      background: #fff;
+      border-radius: 18px;
+      margin: 0 auto 16px;
+      display: flex; align-items: center; justify-content: center;
+      overflow: hidden;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    }
+    header .app-icon img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+    header h1 { font-size: 26px; font-weight: 700; letter-spacing: 0.3px; }
+    header p  { font-size: 14px; opacity: 0.85; margin-top: 6px; }
+
+    .container {
+      max-width: 760px;
+      margin: 36px auto;
+      padding: 0 20px 60px;
+    }
+
+    .card {
+      background: #fff;
+      border-radius: 12px;
+      box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+      padding: 28px;
+      margin-bottom: 20px;
+      border: 1px solid #e8eeff;
+      text-align: center;
+    }
+
+    .card p {
+      font-size: 15px;
+      color: #444;
+      margin-bottom: 20px;
+    }
+
+    .features {
+      text-align: left;
+      max-width: 480px;
+      margin: 0 auto 24px;
+      font-size: 15px;
+      color: #333;
+      list-style: none;
+    }
+    .features li {
+      padding: 4px 0;
+    }
+    .features li::before {
+      content: "✓ ";
+      color: #1A3A6E;
+      font-weight: 700;
+    }
+
+    .play-btn {
+      display: inline-block;
+      transition: transform 0.15s ease;
+    }
+    .play-btn:hover { transform: scale(1.03); }
+    .play-btn img {
+      height: 58px;
+      width: auto;
+    }
+
+    .links {
+      margin-top: 24px;
+      font-size: 14px;
+      color: #666;
+    }
+    .links a {
+      color: #1A3A6E;
+      text-decoration: none;
+      margin: 0 10px;
+      font-weight: 500;
+    }
+    .links a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="app-icon">
+      <img src="./app-icon.webp" alt="GPS Land Area Measure" />
+    </div>
+    <h1>GPS Land Area Measure</h1>
+    <p>Field Area, Distance &amp; Marker Tool by Srini Apps</p>
+  </header>
+
+  <div class="container">
+    <div class="card">
+      <p>Measure any land, field, or plot accurately using your phone's GPS, map tap, or coordinates.</p>
+
+      <ul class="features">
+        <li>Field (Area &amp; Perimeter), Distance &amp; Marker modes</li>
+        <li>Live unit switching (Acres, Hectares, Cents, Sq.m, Auto &amp; more)</li>
+        <li>Import &amp; Export KML, KMZ, GeoJSON, Shapefile, PDF &amp; CSV</li>
+        <li>Cloud Backup &amp; Sync with Google</li>
+      </ul>
+
+      <a class="play-btn" href="https://play.google.com/store/apps/details?id=com.sriniapps.landmeasure" target="_blank" rel="noopener noreferrer">
+        <img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" alt="Get it on Google Play" />
+      </a>
+
+      <div class="links">
+        <a href="./privacy-policy.html">Privacy Policy</a>
+        &bull;
+        <a href="https://srinivasaluna.github.io/area_conversion.html">Area Converter</a>
+        &bull;
+        <a href="mailto:srinivasalu.na@gmail.com">Contact</a>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
