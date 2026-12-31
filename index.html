@@ -1,22 +1,158 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Srini Apps</title>
+    <meta name="description" content="Android apps by Srini Apps — GPS Land Area Measure.">
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f5f5f5;
+            color: #1f2937;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+        header {
+            background: linear-gradient(135deg, #1A3A6E 0%, #244f94 100%);
+            color: #fff;
+            padding: 40px 20px;
+            text-align: center;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 30px;
+            letter-spacing: -0.3px;
+        }
+        header p {
+            margin: 8px 0 0;
+            font-size: 15px;
+            opacity: 0.9;
+        }
+        main {
+            flex: 1;
+            width: 100%;
+            max-width: 720px;
+            margin: 32px auto;
+            padding: 0 16px;
+        }
+        .card {
+            background: #fff;
+            border-radius: 12px;
+            padding: 24px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.07);
+            display: flex;
+            gap: 20px;
+            align-items: flex-start;
+        }
+        .app-icon {
+            width: 72px;
+            height: 72px;
+            border-radius: 16px;
+            flex-shrink: 0;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.12);
+        }
+        .card-body {
+            flex: 1;
+        }
+        .card h2 {
+            margin: 0 0 6px;
+            color: #1A3A6E;
+            font-size: 21px;
+        }
+        .card p {
+            margin: 0 0 18px;
+            line-height: 1.55;
+            color: #4b5563;
+            font-size: 15px;
+        }
+        .actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            align-items: center;
+        }
+        .btn-primary {
+            display: inline-block;
+            background-color: #1A3A6E;
+            color: #fff;
+            padding: 10px 18px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 14px;
+        }
+        .btn-primary:hover {
+            background-color: #142d56;
+        }
+        .btn-secondary {
+            display: inline-block;
+            color: #1A3A6E;
+            padding: 10px 14px;
+            border-radius: 8px;
+            border: 1px solid #d1d5db;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 14px;
+            background-color: #fff;
+        }
+        .btn-secondary:hover {
+            background-color: #f9fafb;
+        }
+        footer {
+            text-align: center;
+            padding: 24px 16px;
+            font-size: 13px;
+            color: #6b7280;
+        }
+        footer a {
+            color: #1A3A6E;
+            text-decoration: none;
+        }
+        footer a:hover {
+            text-decoration: underline;
+        }
+        @media (max-width: 520px) {
+            .card {
+                flex-direction: column;
+                align-items: center;
+                text-align: center;
+            }
+            .actions {
+                justify-content: center;
+            }
+        }
+    </style>
 </head>
 <body>
+    <header>
+        <h1>Srini Apps</h1>
+        <p>Simple, reliable Android utilities</p>
+    </header>
 
-    <h2>Our Apps</h2>
+    <main>
+        <div class="card">
+            <img class="app-icon" src="gps-land-area-measure/app-icon.webp" alt="GPS Land Area Measure icon">
+            <div class="card-body">
+                <h2>GPS Land Area Measure</h2>
+                <p>Measure land areas, perimeters, and distances on the map using GPS or manual points.</p>
+                <div class="actions">
+                    <a class="btn-primary" href="gps-land-area-measure/index.html">View App Page</a>
+                    <a class="btn-secondary" href="https://play.google.com/store/apps/details?id=com.sriniapps.landmeasure" target="_blank" rel="noopener">Google Play</a>
+                    <a class="btn-secondary" href="gps-land-area-measure/privacy-policy.html">Privacy Policy</a>
+                </div>
+            </div>
+        </div>
+    </main>
 
-    <h3>TN Land Guide</h3>
-    <p>Access Tamil Nadu land records and services in one place.</p>
-
-    <p>
-        <a href="privacy_policy_landguide.html">Privacy Policy</a>
-    </p>
-
-    <hr>
-
-    <p>More apps coming soon...</p>
-
+    <footer>
+        &copy; 2027 Srini Apps &middot; <a href="mailto:srinivasalu.na@gmail.com">srinivasalu.na@gmail.com</a>
+    </footer>
 </body>
 </html>
